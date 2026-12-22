@@ -2,7 +2,7 @@
 
 A representative subset of the 84-item Korea Launch Checklist, for indie developers and small teams outside Korea shipping a web app, SaaS product, or mobile app to users in South Korea. Mark each item `Done`, `Not applicable`, or `Risk accepted` — and test with Korean text, a Korean name, a Korean mobile number, and a Korean address, not with the English version.
 
-> General product information, checked against public sources on **2026-12-22** (official Korean sources first). **Not legal, tax, or regulatory advice.** Rules change; re-verify regulatory items against official sources and qualified Korean counsel before launch. The full 84-item checklist with the complete source list is a free download: https://willowform.gumroad.com/l/korea-launch-checklist
+> General product information, checked against public sources on **2026-12-22** (official Korean sources first). **Not legal, tax, or regulatory advice.** Rules change; re-verify regulatory items against official sources and qualified Korean counsel before launch. The full 84-item checklist with the complete source list is a free download: https://willowform.gumroad.com/l/korea-launch-checklist?utm_source=github&utm_medium=referral
 
 ## 1. Korean voice: pick one politeness level
 
@@ -114,4 +114,4 @@ If any answer is no, fix that before you spend on Korean marketing. Korean users
 
 ---
 
-*This condensed edition is general information for product planning. It is not legal, tax, or regulatory advice. Full 84-item version with sources: https://willowform.gumroad.com/l/korea-launch-checklist*
+*This condensed edition is general information for product planning. It is not legal, tax, or regulatory advice. Full 84-item version with sources: https://willowform.gumroad.com/l/korea-launch-checklist?utm_source=github&utm_medium=referral*
