@@ -40,7 +40,7 @@ If you already have a Korean entity, office, or business registration, the selle
 
 This repo contains 32 representative checks so you can evaluate the approach in the open. The complete free checklist — all **84 items** across 13 sections, with the full source list — is available as a free download (Markdown / HTML / PDF):
 
-**→ [Korea Launch Checklist (free, 84 items) on Gumroad](https://willowform.gumroad.com/l/korea-launch-checklist)**
+**→ [Korea Launch Checklist (free, 84 items) on Gumroad](https://willowform.gumroad.com/l/korea-launch-checklist?utm_source=github&utm_medium=referral)**
 
 ## Sources
 
@@ -60,4 +60,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: sourced corrections and f
 
 ---
 
-*Want the worked fixes, not just the checks? The paid **Korea Launch Pack** adds 30 detailed fix items with severity ratings (Blocker / Trust-killer / Polish), each with the problem, the fix, and a test you can run; 40 ready-to-adapt Korean UI strings (CSV/JSON); and a 45-case QA checklist with a Korean test-data pack. One-time purchase: https://willowform.gumroad.com/l/korea-launch-pack*
+*Want the worked fixes, not just the checks? The paid **Korea Launch Pack** adds 30 detailed fix items with severity ratings (Blocker / Trust-killer / Polish), each with the problem, the fix, and a test you can run; 40 ready-to-adapt Korean UI strings (CSV/JSON); and a 45-case QA checklist with a Korean test-data pack. One-time purchase: https://willowform.gumroad.com/l/korea-launch-pack?utm_source=github&utm_medium=referral*
